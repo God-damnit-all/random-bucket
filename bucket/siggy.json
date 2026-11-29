@@ -1,12 +1,12 @@
 {
-    "version": "1.15.0",
+    "version": "1.15.1",
     "description": "TUI Signal messenger client with an IRC aesthetic and Vim-like keybindings",
     "homepage": "https://github.com/johnsideserf/siggy",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/johnsideserf/siggy/releases/download/v1.15.0/siggy-v1.15.0-x86_64-pc-windows-msvc.zip",
-            "hash": "16b15e2b92049a30f27dc9d151e7a91477100be877b74998feafce2949821ad5"
+            "url": "https://github.com/johnsideserf/siggy/releases/download/v1.15.1/siggy-v1.15.1-x86_64-pc-windows-msvc.zip",
+            "hash": "c60585dc2b68f86d9dab6e839b2599bf995fd2d2dc6dce0322455361aac7cf87"
         }
     },
     "installer": {
