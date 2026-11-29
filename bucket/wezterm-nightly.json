@@ -1,12 +1,12 @@
 {
-    "version": "1026152a",
+    "version": "9c3ede5f",
     "description": "GPU-accelerated terminal emulator (nightly builds)",
     "homepage": "https://github.com/wez/wezterm",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/wez/wezterm/releases/download/nightly/WezTerm-windows-nightly.zip#/1026152a.zip",
-            "hash": "58c27473b1ce95b4b083b264bc8e6ae34028f15672c247a13a963b4709bf4f7d"
+            "url": "https://github.com/wez/wezterm/releases/download/nightly/WezTerm-windows-nightly.zip#/9c3ede5f.zip",
+            "hash": "46db9fc5ce52d160182955d3a971fece712e01696d36427caf616f68e4197efc"
         }
     },
     "installer": {
