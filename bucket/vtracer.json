@@ -1,12 +1,12 @@
 {
-    "version": "1.0.0-alpha.1",
+    "version": "1.0.0",
     "description": "A CLI tool for vectorizing raster images (e.g. JPG, PNG) to convert them into into SVG files",
     "homepage": "https://github.com/visioncortex/vtracer",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/visioncortex/vtracer/releases/download/1.0.0-alpha.1/vtracer-x86_64-pc-windows-msvc.zip",
-            "hash": "a97b8b2ff80419d9fb59cef704a1f9beb6bd66f850761ef632e59bd506cffd79"
+            "url": "https://github.com/visioncortex/vtracer/releases/download/1.0.0/vtracer-x86_64-pc-windows-msvc.zip",
+            "hash": "3aa7a15f816c75d551915c743c01a5b44f042c632a193dd1b2738def5cff2008"
         }
     },
     "bin": "vtracer.exe",
