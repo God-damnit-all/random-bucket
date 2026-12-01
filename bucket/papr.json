@@ -1,12 +1,12 @@
 {
-    "version": "0.1.2",
+    "version": "0.1.3",
     "description": "TUI workspace for academic research; features a personalized daily papers feed, arXiv search, PDF library management, PDF viewer, Markdown note-taking, automatic paper organization, and manuscript editing with LaTeX and Typst",
     "homepage": "https://github.com/AfrozSaqlain/Papr",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.2/papr-tui-x86_64-pc-windows-msvc.zip",
-            "hash": "a0d167ba99af077d6ad342a9df4fe9b052d54f880c909e0e79e1e4023b703e4b"
+            "url": "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.3/papr-tui-x86_64-pc-windows-msvc.zip",
+            "hash": "2f465778b67706d44c525be15962b20a9572327890bd048d8611c462b413b247"
         }
     },
     "bin": "papr.exe",
