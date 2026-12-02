@@ -1,18 +1,18 @@
 {
-    "version": "0.15.0",
+    "version": "0.15.1",
     "description": "A terminal UI (TUI) for Windows Package Manager (winget) — search, install, upgrade, and manage packages",
     "homepage": "https://github.com/shanselman/winget-tui",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "extract_dir": "winget-tui-0.15.0-x64",
-            "url": "https://github.com/shanselman/winget-tui/releases/download/v0.15.0/winget-tui-0.15.0-x64.zip",
-            "hash": "2b6d466f1154e02bcc5ed767a46eeda6939627884aec321c2faa21651bae0837"
+            "extract_dir": "winget-tui-0.15.1-x64",
+            "url": "https://github.com/shanselman/winget-tui/releases/download/v0.15.1/winget-tui-0.15.1-x64.zip",
+            "hash": "cc373ecf6e563879aeb0b2cd0c236f5cdfc57184d1bf862b20bd597ae427fc39"
         },
         "arm64": {
-            "extract_dir": "winget-tui-0.15.0-arm64",
-            "url": "https://github.com/shanselman/winget-tui/releases/download/v0.15.0/winget-tui-0.15.0-arm64.zip",
-            "hash": "ad170ffad2bb5487002c701e933b5f2d5ee60ea721bb9371a4b009336584dc5a"
+            "extract_dir": "winget-tui-0.15.1-arm64",
+            "url": "https://github.com/shanselman/winget-tui/releases/download/v0.15.1/winget-tui-0.15.1-arm64.zip",
+            "hash": "f8833d3eaf3f377a5a49ae9677be591ec5b1c773a766018ce4530060189dc408"
         }
     },
     "bin": "winget-tui.exe",
