@@ -1,0 +1,28 @@
+{
+    "version": "0.3.3",
+    "description": "CLI tool for adding Windows resources to executable files",
+    "homepage": "https://github.com/tc-hib/go-winres",
+    "license": "0BSD",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/tc-hib/go-winres/releases/download/v0.3.3/go-winres_v0.3.3_windows_amd64.7z",
+            "hash": "50201eb44d16909921955f893c90bda49da5d9c7d9bad551629b7f72721e036f"
+        },
+        "32bit": {
+            "url": "https://github.com/tc-hib/go-winres/releases/download/v0.3.3/go-winres_v0.3.3_windows_386.7z",
+            "hash": "d9cfe10211eb0efdf5da9591d023a26b1b6014a1838521b4aab7d810552aae52"
+        }
+    },
+    "bin": "go-winres.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/tc-hib/go-winres/releases/download/v$version/go-winres_v$version_windows_amd64.7z"
+            },
+            "32bit": {
+                "url": "https://github.com/tc-hib/go-winres/releases/download/v$version/go-winres_v$version_windows_386.7z"
+            }
+        }
+    }
+}
