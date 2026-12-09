@@ -1,12 +1,12 @@
 {
-    "version": "2.4.0",
+    "version": "2.5.0",
     "description": "Local-first, full-text search engine (primarily for code) with AI agent integration",
     "homepage": "https://github.com/reflex-search/reflex",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/reflex-search/reflex/releases/download/v2.4.0/reflex-search-x86_64-pc-windows-msvc.zip",
-            "hash": "da749b63aeaccef9696ed7d7c2a1a821e7ba39e1666304bfb6bf4082fc9580c2"
+            "url": "https://github.com/reflex-search/reflex/releases/download/v2.5.0/reflex-search-x86_64-pc-windows-msvc.zip",
+            "hash": "4c235b495b25f4b5d26ec4c66b8947c34a882c5be2cd73ca9a254895a108662e"
         }
     },
     "installer": {
