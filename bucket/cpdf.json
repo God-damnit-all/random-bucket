@@ -1,16 +1,16 @@
 {
-    "version": "2.9.3",
+    "version": "2.9.4",
     "description": "Coherent PDF Command Line Tools is a powerful cross-platform utility used to modify, merge, split, encrypt, and manipulate PDFs without quality loss",
     "homepage": "https://github.com/coherentgraphics/cpdf-binaries",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://codeload.github.com/coherentgraphics/cpdf-binaries/zip/refs/heads/master#/2.9.3.zip",
-            "hash": "55b0a5271a764fcc431209cf6cff240403bc4a359f0b2e27de415b4b2d01d120"
+            "url": "https://codeload.github.com/coherentgraphics/cpdf-binaries/zip/refs/heads/master#/2.9.4.zip",
+            "hash": "46e51438b2c1d32df1873c209cb0bf59c4c267479740daff6aea903da2b29505"
         },
         "32bit": {
-            "url": "https://codeload.github.com/coherentgraphics/cpdf-binaries/zip/refs/heads/master#/2.9.3.zip",
-            "hash": "55b0a5271a764fcc431209cf6cff240403bc4a359f0b2e27de415b4b2d01d120"
+            "url": "https://codeload.github.com/coherentgraphics/cpdf-binaries/zip/refs/heads/master#/2.9.4.zip",
+            "hash": "46e51438b2c1d32df1873c209cb0bf59c4c267479740daff6aea903da2b29505"
         }
     },
     "extract_dir": "cpdf-binaries-master",
