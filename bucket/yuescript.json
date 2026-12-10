@@ -1,27 +1,27 @@
 {
-    "version": "0.34.3",
+    "version": "0.34.4",
     "description": "A language that compiles to Lua (just like the MoonScript language it's derived from); it continues to adopt new features to stay up-to-date",
     "homepage": "https://yuescript.org/",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/pigpigyyy/Yuescript/releases/download/v0.34.3/yue-windows-x64.7z",
-                "https://github.com/pigpigyyy/Yuescript/releases/download/v0.34.3/yue-windows-x64-lua53-dll.7z"
+                "https://github.com/pigpigyyy/Yuescript/releases/download/v0.34.4/yue-windows-x64.7z",
+                "https://github.com/pigpigyyy/Yuescript/releases/download/v0.34.4/yue-windows-x64-lua53-dll.7z"
             ],
             "hash": [
-                "548b2fe699f46080cbca6c3d5951df2bcbcbb6bbdd215744054020962e6b7075",
-                "ea3edb12c44982807d7377f5222920e7eb80884bda90da0acb8112a34fdcb3be"
+                "2372dede380dd2dbd4dc31fb47340fc66ca845166bdb171c018877609c65b816",
+                "ee13a9c40813bbf700acbea55ddb6968f193db44f7070fa1e73fade3eb444608"
             ]
         },
         "32bit": {
             "url": [
-                "https://github.com/pigpigyyy/Yuescript/releases/download/v0.34.3/yue-windows-x86.7z",
-                "https://github.com/pigpigyyy/Yuescript/releases/download/v0.34.3/yue-windows-x86-lua53-dll.7z"
+                "https://github.com/pigpigyyy/Yuescript/releases/download/v0.34.4/yue-windows-x86.7z",
+                "https://github.com/pigpigyyy/Yuescript/releases/download/v0.34.4/yue-windows-x86-lua53-dll.7z"
             ],
             "hash": [
-                "5da1f4fd6036121c920f6fc57c4435dc7f88fa6cbb87cc5ad49bc8a0c50bf357",
-                "42f299b3d27793daaa3c288835982b2a4b3252015c1128a413cb659c28304fa7"
+                "2b08f266716b0f90c121097ab9329f7ae70551f3eff6f1e6b2fdfbae5de8ede9",
+                "d737dde0e27fa1e5a529526713a399375846f981a5dd1945c3fde0eb1926ebac"
             ]
         }
     },
