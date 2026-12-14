@@ -1,16 +1,19 @@
 {
-    "version": "0.0.5",
+    "version": "0.0.6",
     "description": "Pure-Rust media transcoding framework — codecs, containers, filters, and a JSON transcode job graph",
     "homepage": "https://github.com/OxideAV/oxideav-workspace",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "extract_dir": "oxideav-v0.0.5-windows-x86_64",
-            "url": "https://github.com/OxideAV/oxideav-workspace/releases/download/v0.0.5/oxideav-v0.0.5-windows-x86_64.zip",
-            "hash": "eb9471c936575bb3e96e45f6197ac8aafa3fbdd1e45dccd2a5a44478dcd0ceff"
+            "extract_dir": "oxideav-v0.0.6-windows-x86_64",
+            "url": "https://github.com/OxideAV/oxideav-workspace/releases/download/v0.0.6/oxideav-v0.0.6-windows-x86_64.zip",
+            "hash": "233ea5ccb3e7b216433aac0020d17eef5f9d665d037ccbbdb8fd410696da0586"
         }
     },
-    "bin": [ "oxideav.exe", "oxideplay.exe" ],
+    "bin": [
+        "oxideav.exe",
+        "oxideplay.exe"
+    ],
     "checkver": {
         "github": "https://github.com/OxideAV/oxideav-workspace"
     },
