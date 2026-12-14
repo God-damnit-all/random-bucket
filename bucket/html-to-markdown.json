@@ -1,17 +1,17 @@
 {
-    "version": "4.0.2",
+    "version": "4.0.3",
     "description": "High-performance HTML to Markdown conversion powered by Rust",
     "homepage": "https://github.com/kreuzberg-dev/html-to-markdown",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kreuzberg-dev/html-to-markdown/releases/download/v4.0.2/cli-x86_64-pc-windows-msvc.zip",
-            "hash": "2a2d012a5149b797526e6226f276530deb1d09fce8f6e4ec7143dd0e84d6ac04",
+            "url": "https://github.com/kreuzberg-dev/html-to-markdown/releases/download/v4.0.3/cli-x86_64-pc-windows-msvc.zip",
+            "hash": "1c2166caa4a704dc7a24ab1f54ff4e25e2d4757174ea3ada4d7a4c9bb33d0592",
             "extract_dir": "cli-x86_64-pc-windows-msvc"
         },
         "arm64": {
-            "url": "https://github.com/kreuzberg-dev/html-to-markdown/releases/download/v4.0.2/cli-aarch64-pc-windows-msvc.zip",
-            "hash": "a67742fb037fe5c8ddb9ff4cdaf924de3fc331a4c1ab4d570eb981882ec27749",
+            "url": "https://github.com/kreuzberg-dev/html-to-markdown/releases/download/v4.0.3/cli-aarch64-pc-windows-msvc.zip",
+            "hash": "e83b31cb9839e8bdb37a1842793a05d77e12e48f90390a8f70dbaa152e72f345",
             "extract_dir": "cli-aarch64-pc-windows-msvc"
         }
     },
