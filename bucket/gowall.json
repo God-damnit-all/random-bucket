@@ -1,16 +1,16 @@
 {
-    "version": "0.2.4",
+    "version": "0.2.5",
     "description": "A tool to convert an image (e.g. a desktop wallpaper) to any color scheme/palette you'd like",
     "homepage": "https://github.com/Achno/gowall",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Achno/gowall/releases/download/v0.2.4/gowall-amd64-windows.tar.gz",
-            "hash": "68b589de84455d688edda6f8e327a12fdd0011b2d7d2105f09a5b8a511de0bad"
+            "url": "https://github.com/Achno/gowall/releases/download/v0.2.5/gowall-amd64-windows.tar.gz",
+            "hash": "7e3ccb686848cf013754c0d6dece0370a9ce0a056754940ba704b710cba612f9"
         },
         "arm64": {
-            "url": "https://github.com/Achno/gowall/releases/download/v0.2.4/gowall-arm64-windows.tar.gz",
-            "hash": "1ad9e55237c15b3774795948b8eda39f397fcfe79da16051681a7c7c65ccac97"
+            "url": "https://github.com/Achno/gowall/releases/download/v0.2.5/gowall-arm64-windows.tar.gz",
+            "hash": "f74f412ab86dfe8ac75ff687effb5adc7b211ba41a77ec2917b4a69dfa98d733"
         }
     },
     "bin": "gowall.exe",
