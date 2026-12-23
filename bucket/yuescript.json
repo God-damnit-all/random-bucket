@@ -1,27 +1,27 @@
 {
-    "version": "0.34.4",
+    "version": "0.34.5",
     "description": "A language that compiles to Lua (just like the MoonScript language it's derived from); it continues to adopt new features to stay up-to-date",
     "homepage": "https://yuescript.org/",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/pigpigyyy/Yuescript/releases/download/v0.34.4/yue-windows-x64.7z",
-                "https://github.com/pigpigyyy/Yuescript/releases/download/v0.34.4/yue-windows-x64-lua53-dll.7z"
+                "https://github.com/pigpigyyy/Yuescript/releases/download/v0.34.5/yue-windows-x64.7z",
+                "https://github.com/pigpigyyy/Yuescript/releases/download/v0.34.5/yue-windows-x64-lua53-dll.7z"
             ],
             "hash": [
-                "2372dede380dd2dbd4dc31fb47340fc66ca845166bdb171c018877609c65b816",
-                "ee13a9c40813bbf700acbea55ddb6968f193db44f7070fa1e73fade3eb444608"
+                "7b23049c676e1e3c0b61035a81b5fff520eb3513c2ebcbb3972fa2c32473e163",
+                "3966ba5108c1d959bb9293c3203bc09f953d11b8623829445d61cbf24d246f8d"
             ]
         },
         "32bit": {
             "url": [
-                "https://github.com/pigpigyyy/Yuescript/releases/download/v0.34.4/yue-windows-x86.7z",
-                "https://github.com/pigpigyyy/Yuescript/releases/download/v0.34.4/yue-windows-x86-lua53-dll.7z"
+                "https://github.com/pigpigyyy/Yuescript/releases/download/v0.34.5/yue-windows-x86.7z",
+                "https://github.com/pigpigyyy/Yuescript/releases/download/v0.34.5/yue-windows-x86-lua53-dll.7z"
             ],
             "hash": [
-                "2b08f266716b0f90c121097ab9329f7ae70551f3eff6f1e6b2fdfbae5de8ede9",
-                "d737dde0e27fa1e5a529526713a399375846f981a5dd1945c3fde0eb1926ebac"
+                "e623548efca30aa728e036849f0cfddf852cb43e2bfa0d60e4015298522973ea",
+                "a9eb22a11a1f62b6dba88563f252372922423a0f417e0e09217d6b7e269b7209"
             ]
         }
     },
