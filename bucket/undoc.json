@@ -1,12 +1,12 @@
 {
-    "version": "0.32.0",
+    "version": "0.33.0",
     "description": "A CLI tool for converting extracted content (with CJK support); DOCX/XLSX/PPTX ► Markdown/Plaintext/JSON",
     "homepage": "https://github.com/iyulab/undoc",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/iyulab/undoc/releases/download/v0.32.0/undoc-windows-x86_64-v0.32.0.zip",
-            "hash": "76d6b15ea2f023808176993e5729a31c7abe43e5d78f9d0d0ad18d252928f489"
+            "url": "https://github.com/iyulab/undoc/releases/download/v0.33.0/undoc-windows-x86_64-v0.33.0.zip",
+            "hash": "1bec6a711f180a93d8a5350e9d58ea976a223cc7c4243717764557a8a985aa40"
         }
     },
     "bin": "undoc.exe",
