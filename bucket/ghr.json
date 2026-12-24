@@ -1,18 +1,18 @@
 {
-    "version": "0.10.5",
+    "version": "0.11.1",
     "description": "A toolkit for GitHub releases",
     "homepage": "https://github.com/cataggar/ghr",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "extract_dir": "ghr-0.10.5-windows-x64",
-            "url": "https://github.com/cataggar/ghr/releases/download/v0.10.5/ghr-0.10.5-windows-x64.zip",
-            "hash": "66592ff2fa942e990bef991224848d8f087dcba506856b720c46eb11d3b069ca"
+            "extract_dir": "ghr-0.11.1-windows-x64",
+            "url": "https://github.com/cataggar/ghr/releases/download/v0.11.1/ghr-0.11.1-windows-x64.zip",
+            "hash": "43add71255a663a34dd08e35bf24edca21551f82733adc40fa3edfb2d39fad9c"
         },
         "arm64": {
-            "extract_dir": "ghr-0.10.5-windows-arm64",
-            "url": "https://github.com/cataggar/ghr/releases/download/v0.10.5/ghr-0.10.5-windows-arm64.zip",
-            "hash": "0915211d2568fc6270517ea0933094597b528857102e47bbdd953035f7f18ba0"
+            "extract_dir": "ghr-0.11.1-windows-arm64",
+            "url": "https://github.com/cataggar/ghr/releases/download/v0.11.1/ghr-0.11.1-windows-arm64.zip",
+            "hash": "0ec9d5bd269fcf406e5be601614a99c217aa62900018c0121dcf8880a42d4085"
         }
     },
     "bin": "ghr.exe",
