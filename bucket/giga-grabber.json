@@ -1,12 +1,12 @@
 {
-    "version": "1.5.1",
+    "version": "1.5.2",
     "description": "A fast and stable MEGA downloader with both a GUI and CLI functionality",
     "homepage": "https://github.com/chanderlud/giga-grabber",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/chanderlud/giga-grabber/releases/download/v1.5.1/giga-grabber-1.5.1-windows-standalone-x86_64.exe#/giga-grabber.exe",
-            "hash": "47d8fb6a22077b7b8eb29041686cf2dad26cbd8d9119839661e6ee1e82d55ebe"
+            "url": "https://github.com/chanderlud/giga-grabber/releases/download/v1.5.2/giga-grabber-1.5.2-windows-standalone-x86_64.exe#/giga-grabber.exe",
+            "hash": "99e9ff6d1fd9c278bdaf415fc5a20d5fad1ccc94e3bbe6dea4547c3d13d43324"
         }
     },
     "installer": {
