@@ -1,16 +1,16 @@
 {
-    "version": "0.5.25",
+    "version": "0.6.0",
     "description": "Typed superset of Lua that transpiles to idiomatic Lua for any target between 5.1 and 5.4 (plus LuaJIT)",
     "homepage": "https://github.com/nebra-lang/nebra",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nebra-lang/nebra/releases/download/v0.5.25/nebra-win-x64.zip",
-            "hash": "6cc2384364d6846419259b730c6e1d29a913d267ac817040b34e34dc2bb4a9b5"
+            "url": "https://github.com/nebra-lang/nebra/releases/download/v0.6.0/nebra-win-x64.zip",
+            "hash": "b9527da471a2826e4cca03c7d37d03149bf4bed641542889fdd4d6f6bd74fa1b"
         },
         "arm64": {
-            "url": "https://github.com/nebra-lang/nebra/releases/download/v0.5.25/nebra-win-arm64.zip",
-            "hash": "43c9ff51095bc5c569168111f8b36859b481de18ada86d7564be6c73304f1d26"
+            "url": "https://github.com/nebra-lang/nebra/releases/download/v0.6.0/nebra-win-arm64.zip",
+            "hash": "ee106c7fd756362c0c982f10cea312b51e84204411bdd584f7f24f22f6c29f53"
         }
     },
     "post_install": "Remove-Item -PSPath $dir\\neb.exe",
