@@ -1,12 +1,12 @@
 {
-    "version": "0.57.0",
+    "version": "0.58.0",
     "description": "AI-powered terminal workspace",
     "homepage": "https://github.com/acrotron/aye-chat",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/acrotron/aye-chat/releases/download/v0.57.0/aye-chat-portable-win64.zip",
-            "hash": "c8d533df06984c4ec749bda95e97c1d8b77a5a3c4da29ea453f9eeef933583e7"
+            "url": "https://github.com/acrotron/aye-chat/releases/download/v0.58.0/aye-chat-portable-win64.zip",
+            "hash": "7b5c4e0d7f0b1cb3ef27be3fe7a0b64bcb70372acd0521b530a09d97149065e0"
         }
     },
     "bin": "aye.exe",
