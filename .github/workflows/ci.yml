@@ -51,7 +51,7 @@ jobs:
           path: scoop_core
       -
         name: Install and cache test dependencies
-        uses: potatoqualitee/psmodulecache@v6.3
+        uses: potatoqualitee/psmodulecache@v6.4
         with:
           modules-to-cache: BuildHelpers, Pester
           shell: ${{ matrix.shell }}
